@@ -45,7 +45,7 @@ def audit(line: str) -> list[str]:
     for needle in ("tabby", "white muzzle", "chair", "laptop"):
         if needle not in lowered:
             problems.append(f"line lost its exact detail: {needle}")
-    generic = ("cute", "adorable", "fluffy", "best cat", "sweet")
+    generic = ("cute", "adorable", "fluffy", "best cat", "sweet", "lovely")
     for word in generic:
         if word in lowered:
             problems.append(f"line leans on generic word {word}")
